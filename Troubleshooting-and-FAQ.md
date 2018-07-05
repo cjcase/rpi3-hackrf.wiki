@@ -16,3 +16,13 @@ The juice in your Raspberry Pi 3 B+ is not enough for your SDR needs? Worry not!
  ```
  pacman -Syu gnuradio-companion gnuradio-osmosdr hackrf pulseaudio gqrx
  ```
+
+## I want to install xyz software but cant find it in pacman, what do?
+You will need an AUR Helper, sadly I forgot to add one on the first release, however, all packages needed to install AUR packages are installed, this is how you install `aurman`:
+```
+$ git clone https://aur.archlinux.org/aurman.git
+$ cd aurman
+$ makepkg -si
+```
+Then you can use aurman for your AUR needs!  
+`aurman -Ss --aur SDR`
